@@ -5,20 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfólio Pessoal</title>
 
-    <!-- ESTILOS CSS PURO (Sem frameworks externos) -->
     <style>
       :root {
-        /* ALTERE AS CORES AQUI */
-        --bg-primary: #0f172a; /* Fundo principal (Dark) */
-        --bg-secondary: #1e293b; /* Fundo de cards/seções */
-        --bg-card: #334155; /* Fundo dos cards secundários */
-        --text-main: #f8fafc; /* Cor do texto principal */
-        --text-muted: #94a3b8; /* Cor do texto secundário */
-        --accent: #3b82f6; /* Cor de destaque/links/botões */
-        --accent-hover: #2563eb; /* Cor de hover dos botões */
-        --border: #475569; /* Cor das bordas */
-        --radius: 12px; /* Arredondamento padrão de bordas */
-        --transition: all 0.3s ease; /* Transição para animações */
+        --bg-primary: #0f172a; 
+        --bg-secondary: #1e293b;
+        --bg-card: #334155; 
+        --text-main: #f8fafc;
+        --text-muted: #94a3b8;
+        --accent: #3b82f6;
+        --accent-hover: #2563eb; 
+        --border: #475569; 
+        --radius: 12px; 
+        --transition: all 0.3s ease; 
       }
 
       * {
@@ -120,7 +118,7 @@
         align-items: center;
         justify-content: space-between;
         gap: 40px;
-        padding-top: 140px; /* Offset para a navbar fixa */
+        padding-top: 140px;
       }
 
       .hero-text {
@@ -166,7 +164,6 @@
         object-fit: cover;
       }
 
-      /* Botões Estilizados */
       .btn {
         display: inline-block;
         padding: 12px 28px;
@@ -186,7 +183,6 @@
         box-shadow: 0 5px 15px rgba(59, 130, 246, 0.4);
       }
 
-      /* Habilidades */
       .skills-list {
         display: flex;
         flex-wrap: wrap;
@@ -229,7 +225,7 @@
         width: 100%;
         max-width: 100%;
         height: auto;
-        display: block; /* Remove o espaço/respiro em branco padrão abaixo de imagens inline */
+        display: block;
         object-fit: cover;
       }
 
@@ -299,12 +295,12 @@
 
       .cert-card {
         width: 100%;
-        max-width: 500px; /* Evita que o card estique demais e mantenha uma proporção elegante */
+        max-width: 500px;
         background-color: var(--bg-secondary);
         padding: 24px;
         border-radius: var(--radius);
         border: 1px solid var(--border);
-        border-left: 4px solid var(--accent); /* Destaque na borda esquerda */
+        border-left: 4px solid var(--accent);
         transition: var(--transition);
       }
 
@@ -403,7 +399,6 @@
   <body>
     <header>
       <div class="container">
-        <!-- EDITAR: Seu Nome ou Logotipo -->
         <a href="#" class="logo">&lt;Gabriel Gomes Fernandes/&gt;</a>
         <nav>
           <ul>
@@ -419,11 +414,9 @@
     <section id="sobre">
       <div class="container hero">
         <div class="hero-text">
-          <!-- EDITAR: Nome e Profissão/Cargo -->
           <h1>Olá, eu sou <span>Gabriel Gomes</span></h1>
           <h2>2° Semestre · DSM · Fatec Jacareí</h2>
 
-          <!-- EDITAR: Texto explicativo sobre você -->
           <p>
             Dev em formação, atualmente cursando Desenvolvimento de Software
             Multiplataforma
@@ -431,7 +424,6 @@
 
           <a href="#contato" class="btn">Entrar em Contato</a>
 
-          <!-- EDITAR: Suas Habilidades Principais -->
           <div class="skills-list">
             <span class="skill-badge">TypeScript</span>
             <span class="skill-badge">Python</span>
@@ -441,7 +433,6 @@
           </div>
         </div>
 
-        <!-- EDITAR: Foto de perfil (Altere o SRC para a URL da sua imagem) -->
         <div class="profile-img-container">
           <img
             src="assets/foto_perfil.jpg"
@@ -456,35 +447,29 @@
         <h2 class="section-title">Projetos</h2>
 
         <div class="projects-grid">
-          <!-- CARD PROJETO 1 (Copie e cole este bloco para criar novos projetos) -->
           <article class="project-card">
-            <!-- EDITAR: Imagem do projeto (URL) -->
             <img
               src="assets/Logo-Scrum_do_Zero.png"
               alt="Capa Scrum do Zero"
               class="project-img"
             />
             <div class="project-info">
-              <!-- EDITAR: Título do Projeto -->
               <h3 class="project-title">Scrum do Zero</h3>
-              <!-- EDITAR: Descrição resumida -->
               <p class="project-description">
                 Aplicação web para aprendizado de Scrum desenvolvida com
                 JavaScript, HTML e CSS.
               </p>
-              <!-- EDITAR: Tecnologias Usadas -->
               <div class="project-techs">
                 <span class="tech-tag">HTML5</span>
                 <span class="tech-tag">CSS3</span>
                 <span class="tech-tag">JavaScript</span>
               </div>
-              <!-- EDITAR: Links do Projeto -->
               <div class="project-links">
                 <a
                   href="https://abp-1dsm.onrender.com/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  >Ver Demo &rarr;</a
+                  >Ver Deploy &rarr;</a
                 >
                 <a
                   href="https://github.com/gabrielgomesfernandes/ScrumDoZero"
@@ -496,7 +481,6 @@
             </div>
           </article>
 
-          <!-- CARD PROJETO 2 -->
           <article class="project-card">
             <img
               src="assets/Imagem_placeholder.png"
@@ -520,11 +504,8 @@
     <section id="certificacoes">
       <div class="cert-container">
         <div class="cert-card">
-          <!-- Nome do Curso/Certificação -->
           <h3 class="cert-title">IT Essentials 7.01</h3>
-          <!-- Instituição -->
           <p class="cert-institution">Cisco Networking Academy</p>
-          <!-- Data/Ano -->
           <p class="cert-date">Concluído em 2026</p>
         </div>
       </div>
@@ -539,7 +520,6 @@
             ou por e-mail.
           </p>
 
-          <!-- EDITAR: Redes Sociais e E-mail -->
           <div class="footer-links">
             <a href="mailto:gabrielgfernandes1977@gmail.com">E-mail</a>
             <a
@@ -551,7 +531,6 @@
           </div>
         </div>
 
-        <!-- EDITAR: Créditos / Direitos autorais -->
         <div class="copyright">
           <p>
             &copy; 2026 Gabriel Gomes Fernandes. Todos os direitos reservados.
