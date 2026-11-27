@@ -3,17 +3,36 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfólio Pessoal</title>
+    <title>Gabriel Gomes · Portfólio</title>
+
+    <meta
+      name="description"
+      content="Portfólio de Gabriel Gomes Fernandes, estudante de Desenvolvimento de Software Multiplataforma na Fatec Jacareí."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap"
+      rel="stylesheet"
+    />
+
     <link rel="stylesheet" href="index.css" />
+    <script src="index.js" defer></script>
   </head>
+
   <body>
-    <header>
+    <a class="skip-link" href="#projetos">Ir para o conteúdo</a>
+
+    <header class="site-header">
       <div class="container">
-        <a href="#" class="logo">&lt;Gabriel Gomes Fernandes/&gt;</a>
-        <nav>
+        <a href="#sobre" class="logo">Gabriel Gomes</a>
+
+        <nav aria-label="Principal">
           <ul>
-            <li><a href="#sobre">Sobre</a></li>
             <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#stack">Stack</a></li>
             <li><a href="#certificacoes">Certificações</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
@@ -21,137 +40,501 @@
       </div>
     </header>
 
-    <section id="sobre">
-      <div class="container hero">
-        <div class="hero-text">
-          <h1>Olá, eu sou <span>Gabriel Gomes</span></h1>
-          <h2>2° Semestre · DSM · Fatec Jacareí</h2>
+    <main>
+      <!-- SOBRE -->
+      <section id="sobre" class="hero">
+        <div class="container hero-grid" data-reveal>
+          <div class="hero-text">
+            <h1>Olá, eu sou Gabriel Gomes.</h1>
 
-          <p>
-            Dev em formação, atualmente cursando Desenvolvimento de Software
-            Multiplataforma
-          </p>
+            <p class="lead">
+              Dev Full Stack em formação. Curso Desenvolvimento de Software
+              Multiplataforma no 2° semestre da Fatec Jacareí.
+            </p>
 
-          <a href="#contato" class="btn">Entrar em Contato</a>
+            <div class="hero-actions">
+              <a href="#contato" class="btn">Entrar em contato</a>
+              <a href="#projetos" class="btn btn-ghost">Ver projetos</a>
+            </div>
+          </div>
 
-          <div class="skills-list">
-            <span class="skill-badge">TypeScript</span>
-            <span class="skill-badge">Python</span>
-            <span class="skill-badge">React</span>
-            <span class="skill-badge">PostgreSQL</span>
-            <span class="skill-badge">Docker</span>
+          <div class="portrait" data-glow data-tilt="14">
+            <img
+              src="images/foto_perfil.jpg"
+              alt="Foto de perfil de Gabriel Gomes"
+            />
           </div>
         </div>
+      </section>
 
-        <div class="profile-img-container">
-          <img
-            src="images/foto_perfil.jpg"
-            alt="Foto de perfil de Gabriel Gomes"
-          />
-        </div>
-      </div>
-    </section>
+      <!-- PROJETOS -->
+      <section id="projetos">
+        <div class="container" data-reveal>
+          <h2 class="section-title">Projetos</h2>
 
-    <section id="projetos">
-      <div class="container">
-        <h2 class="section-title">Projetos</h2>
-
-        <div class="projects-grid">
-          <article class="project-card">
-            <img
-              src="images/Logo-Scrum_do_Zero.png"
-              alt="Capa Scrum do Zero"
-              class="project-img"
-            />
-            <div class="project-info">
-              <span class="project-category academic">Acadêmico</span>
-              <h3 class="project-title">Scrum do Zero</h3>
-              <p class="project-description">
-                Aplicação web para aprendizado de Scrum desenvolvida com
-                JavaScript, HTML e CSS.
-                <br /><br />
-                <br>Responsável pela manutenção do github e modelagem do banco de dados<br/>
-                <br /><br />
-                <br />(Realizada em grupo durante o 1° semestre de DSM)<br />
-              </p>
-              <div class="project-techs">
-                <span class="tech-tag">HTML5</span>
-                <span class="tech-tag">CSS3</span>
-                <span class="tech-tag">JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://abp-1dsm.onrender.com/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Ver Deploy &rarr;</a
-                >
-                <a
-                  href="https://github.com/gabrielgomesfernandes/ScrumDoZero"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >Repositório &rarr;</a
-                >
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <img
-              src="images/Imagem_placeholder.png"
-              alt="Capa Catalogo de Jogos"
-              class="project-img"
-            />
-            <div class="project-info">
-              <span class="project-category personal">Pessoal</span>
-              <h3 class="project-title">Catálogo de Jogos</h3>
-              <p class="project-description">
-                Aplicação web para catalogar jogos a partir de uma API externa,
-                permitindo busca e filtragem de jogos por gênero e plataforma.
-              </p>
-              <div class="project-techs"></div>
-              <div class="project-links"></div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="certificacoes">
-      <div class="cert-container">
-        <div class="cert-card">
-          <h3 class="cert-title">IT Essentials 7.01</h3>
-          <p class="cert-institution">Cisco Networking Academy</p>
-          <p class="cert-date">Concluído em 2026</p>
-        </div>
-      </div>
-    </section>
-
-    <footer id="contato">
-      <div class="container">
-        <div class="footer-content">
-          <h2>Vamos trabalhar juntos?</h2>
-          <p>
-            Sinta-se à vontade para entrar em contato através das minhas redes
-            ou por e-mail.
-          </p>
-
-          <div class="footer-links">
-            <a
-              href="https://github.com/gabrielgomesfernandes"
-              target="_blank"
-              rel="noopener noreferrer"
-              >GitHub</a
+          <div class="projects-carousel" data-project-carousel>
+            <button
+              class="carousel-arrow carousel-prev"
+              type="button"
+              aria-label="Projeto anterior"
             >
+              <span aria-hidden="true">&#8592;</span>
+            </button>
+
+            <div class="projects-track" id="projects-track">
+
+              <!-- SCRUM DO ZERO -->
+              <article class="project-card" data-glow data-tilt="6">
+                <img
+                  src="images/Logo-Scrum_do_Zero.png"
+                  alt="Capa do projeto Scrum do Zero"
+                  class="project-img"
+                />
+
+                <div class="project-info">
+                  <span class="project-category academic">Acadêmico</span>
+
+                  <h3 class="project-title">Scrum do Zero</h3>
+
+                  <p class="project-description">
+                    Aplicação web para aprendizado de Scrum.
+                  </p>
+
+                  <dl class="project-details">
+                    <div>
+                      <dt>Meu papel</dt>
+                      <dd>Documentação do GitHub e modelagem UML</dd>
+                    </div>
+
+                    <div>
+                      <dt>Tecnologias</dt>
+                      <dd class="chips">
+                        <span class="chip tech" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/HTML5/E34F26"
+                            alt=""
+                          />
+                          HTML5
+                        </span>
+
+                        <span class="chip tech" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/CSS3/1572B6"
+                            alt=""
+                          />
+                          CSS3
+                        </span>
+
+                        <span class="chip tech" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/JavaScript/F7DF1E"
+                            alt=""
+                          />
+                          JavaScript
+                        </span>
+                      </dd>
+                    </div>
+
+                    <div>
+                      <dt>Ferramentas</dt>
+                      <dd class="chips">
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/Git/F05032"
+                            alt=""
+                          />
+                          Git
+                        </span>
+
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/GitHub/FFFFFF"
+                            alt=""
+                          />
+                          GitHub
+                        </span>
+
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/Render/46E3B7"
+                            alt=""
+                          />
+                          Render
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="project-links">
+                    <a
+                      href="https://abp-1dsm.onrender.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Ver deploy
+                    </a>
+
+                    <a
+                      href="https://github.com/gabrielgomesfernandes/ScrumDoZero"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Repositório
+                    </a>
+                  </div>
+
+                  <p class="project-note">
+                    1° Semestre DSM
+                  </p>
+                </div>
+              </article>
+
+              <!-- CATÁLOGO DE JOGOS -->
+              <article class="project-card" data-glow data-tilt="6">
+                <img
+                  src="images/Imagem_placeholder.png"
+                  alt="Capa do projeto Catálogo de Jogos"
+                  class="project-img"
+                />
+
+                <div class="project-info">
+                  <span class="project-category personal">Pessoal</span>
+
+                  <h3 class="project-title">Catálogo de Jogos</h3>
+
+                  <p class="project-description">
+                    Aplicação web para catalogar jogos a partir de uma API
+                    externa, com busca e filtro por gênero e plataforma.
+                  </p>
+                </div>
+              </article>
+
+              <!-- GREEN ER -->
+              <article class="project-card" data-glow data-tilt="6">
+                <img
+                  src="https://raw.githubusercontent.com/Team-Zero-DSM/GreenER/develop/.github/logo.png"
+                  alt="Logo do projeto GreenER"
+                  class="project-img"
+                />
+
+                <div class="project-info">
+                  <span class="project-category academic">Acadêmico</span>
+
+                  <h3 class="project-title">GreenER</h3>
+
+                  <p class="project-description">
+                    Plataforma web de monitoramento de serviços que estima
+                    consumo energético e emissões de CO₂e, com dashboard,
+                    visualização geográfica e análise de métricas.
+                  </p>
+
+                  <dl class="project-details">
+                    <div>
+                      <dt>Meu papel</dt>
+                      <dd>Implementação da LandingPage e tela de Relatórios</dd>
+                    </div>
+
+                    <div>
+                      <dt>Tecnologias</dt>
+                      <dd class="chips">
+                        <span class="chip tech" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/React/61DAFB"
+                            alt=""
+                          />
+                          React
+                        </span>
+
+                        <span class="chip tech" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/TypeScript/3178C6"
+                            alt=""
+                          />
+                          TypeScript
+                        </span>
+
+                        <span class="chip tech" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/PostgreSQL/4169E1"
+                            alt=""
+                          />
+                          PostgreSQL
+                        </span>
+                      </dd>
+                    </div>
+
+                    <div>
+                      <dt>Ferramentas</dt>
+                      <dd class="chips">
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/Docker/2496ED"
+                            alt=""
+                          />
+                          Docker
+                        </span>
+
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/Vite/646CFF"
+                            alt=""
+                          />
+                          Vite
+                        </span>
+
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/Node.js/339933"
+                            alt=""
+                          />
+                          Node.js
+                        </span>
+
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/Git/F05032"
+                            alt=""
+                          />
+                          Git
+                        </span>
+
+                        <span class="chip tool" data-glow>
+                          <img
+                            class="chip-icon"
+                            src="https://cdn.simpleicons.org/GitHub/FFFFFF"
+                            alt=""
+                          />
+                          GitHub
+                        </span>
+                      </dd>
+                    </div>
+                  </dl>
+
+                  <div class="project-links">
+                    <a
+                      href="https://green-er.vercel.app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Ver deploy
+                    </a>
+
+                    <a
+                      href="https://github.com/Team-Zero-DSM/GreenER"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Repositório
+                    </a>
+                  </div>
+
+                  <p class="project-note">
+                    2° Semestre DSM
+                  </p>
+                </div>
+              </article>
+
+            </div>
+
+            <button
+              class="carousel-arrow carousel-next"
+              type="button"
+              aria-label="Próximo projeto"
+            >
+              <span aria-hidden="true">&#8594;</span>
+            </button>
+          </div>
+
+          <div class="carousel-pagination" aria-label="Selecionar projeto"></div>
+        </div>
+      </section>
+
+      <!-- STACK -->
+      <section id="stack">
+        <div class="container" data-reveal>
+          <h2 class="section-title">Stack</h2>
+
+          <div class="stack-grid">
+            <div class="stack-group">
+              <h3>Tecnologias</h3>
+
+              <ul class="chip-list">
+                <li class="chip tech" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/JavaScript/F7DF1E"
+                    alt=""
+                  />
+                  JavaScript
+                </li>
+
+                <li class="chip tech" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/TypeScript/3178C6"
+                    alt=""
+                  />
+                  TypeScript
+                </li>
+
+                <li class="chip tech" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/Python/3776AB"
+                    alt=""
+                  />
+                  Python
+                </li>
+
+                <li class="chip tech" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/React/61DAFB"
+                    alt=""
+                  />
+                  React
+                </li>
+
+                <li class="chip tech" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/TailwindCSS/06B6D4"
+                    alt=""
+                  />
+                  Tailwind CSS
+                </li>
+
+                <li class="chip tech" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/PostgreSQL/4169E1"
+                    alt=""
+                  />
+                  PostgreSQL
+                </li>
+              </ul>
+            </div>
+
+            <div class="stack-group">
+              <h3>Ferramentas</h3>
+
+              <ul class="chip-list">
+                <li class="chip tool" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/Docker/2496ED"
+                    alt=""
+                  />
+                  Docker
+                </li>
+
+                <li class="chip tool" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/Render/46E3B7"
+                    alt=""
+                  />
+                  Render
+                </li>
+
+                <li class="chip tool" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/Vite/646CFF"
+                    alt=""
+                  />
+                  Vite
+                </li>
+
+                <li class="chip tool" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/Node.js/339933"
+                    alt=""
+                  />
+                  Node.js
+                </li>
+
+                <li class="chip tool" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/Git/F05032"
+                    alt=""
+                  />
+                  Git
+                </li>
+
+                <li class="chip tool" data-glow>
+                  <img
+                    class="chip-icon"
+                    src="https://cdn.simpleicons.org/Figma/F24E1E"
+                    alt=""
+                  />
+                  Figma
+                </li>
+              </ul>
+            </div>
           </div>
         </div>
+      </section>
 
-        <div class="copyright">
-          <p>
+      <!-- CERTIFICAÇÕES -->
+      <section id="certificacoes">
+        <div class="container" data-reveal>
+          <h2 class="section-title">Certificações</h2>
+
+          <div class="cert-grid">
+            <div class="cert-card" data-glow data-tilt="6">
+              <h3 class="cert-title">IT Essentials 7.01</h3>
+
+              <p class="cert-institution">Cisco Networking Academy</p>
+
+              <p class="cert-date">Concluído em 2026</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <footer id="contato">
+        <div class="container" data-reveal>
+          <div class="footer-content">
+            <h2>Vamos trabalhar juntos?</h2>
+
+            <p>Me chame pelas redes. Respondo assim que puder.</p>
+
+            <div class="footer-links">
+              <a
+                href="https://github.com/gabrielgomesfernandes"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+
+              <!-- Adicione aqui seu e-mail ou LinkedIn:
+              <a href="mailto:seu@email.com">E-mail</a> -->
+            </div>
+          </div>
+
+          <p class="copyright">
             &copy; 2026 Gabriel Gomes Fernandes. Todos os direitos reservados.
           </p>
         </div>
-      </div>
-    </footer>
+      </footer>
+    </main>
   </body>
 </html>
